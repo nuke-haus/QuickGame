@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cfkioau0qb72k"]
+
+[ext_resource type="PackedScene" uid="uid://di7t6iaqlyfuo" path="res://Scenes/UI.tscn" id="1_r150o"]
+
+[node name="BaseNode" type="Node2D" unique_id=198556221]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=97288264]
+follow_viewport_enabled = true
+
+[node name="Ui" parent="CanvasLayer" unique_id=1392316927 instance=ExtResource("1_r150o")]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+metadata/_edit_use_anchors_ = true
