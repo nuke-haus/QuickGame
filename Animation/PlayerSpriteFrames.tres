@@ -2,6 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://q7rkn06gnq5g" path="res://Textures/Player/fPlayer_ [human].png" id="1_yxtpn"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxtpn"]
+atlas = ExtResource("1_yxtpn")
+region = Rect2(64, 256, 32, 32)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_jv60j"]
 atlas = ExtResource("1_yxtpn")
 region = Rect2(0, 128, 32, 32)
@@ -61,6 +65,14 @@ region = Rect2(64, 256, 32, 32)
 [resource]
 animations = [{
 "frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_yxtpn")
+}],
+"loop": 1,
+"name": &"Die",
+"speed": 1.0
+}, {
+"frames": [{
 "duration": 10.0,
 "texture": SubResource("AtlasTexture_jv60j")
 }, {
@@ -69,7 +81,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"Jump",
-"speed": 5.0
+"speed": 1.0
 }, {
 "frames": [{
 "duration": 1.0,
